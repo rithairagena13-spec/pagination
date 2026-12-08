@@ -4,7 +4,7 @@ import {
   Layers3,
   Grid2X2,
   MousePointerClick,
-  Infinity,
+  Infinity as InfinityIcon,
   ShoppingBag,
   Sparkles,
 } from "lucide-react";
@@ -32,7 +32,7 @@ const tabs = [
     id: "infinite",
     label: "Infinite Scroll",
     description: "Explore continuously",
-    icon: Infinity,
+    icon: InfinityIcon,
     component: InfiniteScrollPage,
   },
 ];
